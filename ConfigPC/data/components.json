@@ -1,0 +1,64 @@
+[
+  {
+    "id": 101,
+    "category": "CPU",
+    "name": "AMD Ryzen 5 5600",
+    "price": 5200,
+    "powerDraw": 65,
+    "socket": "AM4"
+  },
+  {
+    "id": 102,
+    "category": "CPU",
+    "name": "Intel Core i5-12400F",
+    "price": 6400,
+    "powerDraw": 65,
+    "socket": "LGA1700"
+  },
+  {
+    "id": 201,
+    "category": "Motherboard",
+    "name": "MSI B550M PRO-VDH",
+    "price": 4200,
+    "powerDraw": 35,
+    "socket": "AM4"
+  },
+  {
+    "id": 202,
+    "category": "Motherboard",
+    "name": "ASUS PRIME B660M-K",
+    "price": 4700,
+    "powerDraw": 40,
+    "socket": "LGA1700"
+  },
+  {
+    "id": 301,
+    "category": "GPU",
+    "name": "NVIDIA GeForce RTX 4060",
+    "price": 14200,
+    "powerDraw": 115
+  },
+  {
+    "id": 302,
+    "category": "GPU",
+    "name": "AMD Radeon RX 6700 XT",
+    "price": 15600,
+    "powerDraw": 230
+  },
+  {
+    "id": 401,
+    "category": "PSU",
+    "name": "Chieftec 550W Bronze",
+    "price": 2400,
+    "powerDraw": 0,
+    "powerCapacity": 550
+  },
+  {
+    "id": 402,
+    "category": "PSU",
+    "name": "be quiet! 700W Gold",
+    "price": 4100,
+    "powerDraw": 0,
+    "powerCapacity": 700
+  }
+]

@@ -1,3 +1,7 @@
 /build*/
 /.cmake/
 CMakeLists.txt.user
+
+/.vscode/
+/ConfigPC_Windows_dist/
+/ConfigPC_Windows_dist*.zip
